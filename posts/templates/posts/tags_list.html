@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <h1>Tags</h1>
+  <ul>
+    {% for tag in tags %}
+      <li>{{ tag.name }} — {{ tag.created_at|date:"Y-m-d H:i" }}</li>
+    {% empty %}
+      <li>Heç bir tag yoxdur.</li>
+    {% endfor %}
+  </ul>
+{% endblock %}
